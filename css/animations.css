@@ -1,0 +1,72 @@
+@keyframes floatSoft {
+  0%, 100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+@keyframes popMedal {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.12);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  30% {
+    transform: translateX(-8px);
+  }
+  60% {
+    transform: translateX(8px);
+  }
+}
+
+.decor {
+  animation: floatSoft 4s ease-in-out infinite;
+}
+
+.decor-pencil,
+.decor-letter-c {
+  animation-delay: 900ms;
+}
+
+.decor-star,
+.decor-letter-a {
+  animation-delay: 1400ms;
+}
+
+.medal {
+  animation: popMedal 520ms ease both;
+}
+
+.confetti {
+  animation: floatSoft 3.4s ease-in-out infinite;
+  font-size: 1.55rem;
+}
+
+.shake {
+  animation: shake 320ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
