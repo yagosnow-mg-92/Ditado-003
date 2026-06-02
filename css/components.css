@@ -113,10 +113,10 @@
 }
 
 .mobile-keyboard {
-  width: min(640px, 100%);
+  width: min(680px, 100%);
   display: grid;
-  gap: 7px;
-  padding: 10px;
+  gap: 8px;
+  padding: 12px;
   border: 2px solid var(--line);
   border-radius: var(--radius);
   background: #f5fbff;
@@ -124,29 +124,37 @@
 
 .keyboard-row {
   display: grid;
-  grid-template-columns: repeat(10, minmax(0, 1fr));
-  gap: 5px;
+  gap: 8px;
 }
 
-.keyboard-row:nth-child(3) {
-  grid-template-columns: repeat(7, minmax(0, 1fr));
-  padding-inline: 8%;
+.keyboard-row-5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.keyboard-row-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding-inline: 10%;
+}
+
+.keyboard-row-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding-inline: 20%;
 }
 
 .keyboard-tools {
   grid-template-columns: 1fr 1fr;
-  padding-inline: 18%;
+  padding-inline: 12%;
 }
 
 .keyboard-key {
   min-width: 0;
-  min-height: 38px;
-  padding: 6px 4px;
+  min-height: 50px;
+  padding: 8px 6px;
   border: 0;
   border-radius: 7px;
   background: #ffffff;
   color: var(--ink);
-  font-size: 1rem;
+  font-size: 1.22rem;
   font-weight: 900;
   box-shadow: 0 3px 0 rgba(36, 48, 71, 0.14);
   touch-action: manipulation;

@@ -184,12 +184,29 @@
   }
 
   .keyboard-key {
-    min-height: 34px;
-    padding-inline: 2px;
-    font-size: 0.92rem;
+    min-height: 52px;
+    padding: 8px 4px;
+    font-size: 1.2rem;
+  }
+
+  .mobile-keyboard {
+    gap: 8px;
+    padding: 9px;
+  }
+
+  .keyboard-row {
+    gap: 7px;
+  }
+
+  .keyboard-row-4 {
+    padding-inline: 6%;
+  }
+
+  .keyboard-row-3 {
+    padding-inline: 16%;
   }
 
   .keyboard-tools {
-    padding-inline: 7%;
+    padding-inline: 4%;
   }
 }

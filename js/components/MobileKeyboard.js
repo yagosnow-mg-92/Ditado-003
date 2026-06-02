@@ -1,10 +1,14 @@
 import { createElement } from "../utils/helpers.js";
 
 const KEY_ROWS = [
-  ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
-  ["a", "s", "d", "f", "g", "h", "j", "k", "l", "ç"],
-  ["z", "x", "c", "v", "b", "n", "m"],
-  ["á", "é", "í", "ó", "ú", "â", "ê", "ô", "ã", "õ"]
+  ["q", "w", "e", "r", "t"],
+  ["y", "u", "i", "o", "p"],
+  ["a", "s", "d", "f", "g"],
+  ["h", "j", "k", "l", "ç"],
+  ["z", "x", "c", "v"],
+  ["b", "n", "m"],
+  ["á", "é", "í", "ó", "ú"],
+  ["â", "ê", "ô", "ã", "õ"]
 ];
 
 export default class MobileKeyboard {
@@ -16,7 +20,7 @@ export default class MobileKeyboard {
       children: [
         ...KEY_ROWS.map((row) =>
           createElement("div", {
-            className: "keyboard-row",
+            className: `keyboard-row keyboard-row-${row.length}`,
             children: row.map((key) =>
               createElement("button", {
                 className: "keyboard-key",
